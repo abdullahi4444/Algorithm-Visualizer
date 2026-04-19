@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorithm Visualizer | See Code in Action</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Algorithm Visualizer</h1>
+            <div class="controls glass">
+                <button id="generate-array">New Array</button>
+                <div class="separator"></div>
+                <div class="input-group">
+                    <label>Size</label>
+                    <input type="range" id="array-size" min="10" max="60" value="30">
+                </div>
+                <div class="input-group">
+                    <label>Speed</label>
+                    <input type="range" id="sort-speed" min="1" max="100" value="50">
+                </div>
+                <div class="separator"></div>
+                <select id="algo-select">
+                    <option value="bubble">Bubble Sort</option>
+                    <option value="selection">Selection Sort</option>
+                    <option value="insertion">Insertion Sort</option>
+                </select>
+                <button id="start-sort" class="btn-primary">Visualize!</button>
+            </div>
+        </header>
+
+        <main class="visualizer-area">
+            <div id="array-container" class="array-container"></div>
+        </main>
+
+        <footer class="glass">
+            <div id="stats" class="stats">
+                <span>Comparisons: <b id="comp-count">0</b></span>
+                <span>Swaps: <b id="swap-count">0</b></span>
+            </div>
+        </footer>
+    </div>
+    <script src="sort.js"></script>
+</body>
+</html>
